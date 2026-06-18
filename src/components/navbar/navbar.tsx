@@ -97,6 +97,17 @@ export function Navbar() {
           })}
         </div>
         <div className="flex items-center gap-2">
+          {/* Desktop Resume Button */}
+          <Button asChild size="sm">
+            <a
+              href="/resume/Vivek_Kumar_Resume2026.pdf"
+              download
+              aria-label="Download Resume"
+            >
+              Resume
+            </a>
+          </Button>
+
           <Button
             variant="ghost"
             size="icon"
@@ -106,6 +117,7 @@ export function Navbar() {
           >
             {isDark ? <Sun aria-hidden /> : <Moon aria-hidden />}
           </Button>
+
           <Button
             variant="ghost"
             size="icon"
