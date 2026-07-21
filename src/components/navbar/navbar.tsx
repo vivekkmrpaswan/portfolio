@@ -2,7 +2,7 @@
 
 import type { MouseEvent } from "react";
 import Link from "next/link";
-import { Menu, Moon, Sun, X } from "lucide-react";
+import { Download, Menu, Moon, Sun, X } from "lucide-react";
 import { useTheme } from "next-themes";
 import { useSyncExternalStore, useMemo, useState } from "react";
 import { Button } from "@/components/ui/button";
@@ -100,11 +100,12 @@ export function Navbar() {
           {/* Desktop Resume Button */}
           <Button asChild size="sm">
             <a
-              href="/resume/Vivek_Kumar_Resume2026.pdf"
+              href="/resume/Vivek_Kumar_FC_Resume_2026.pdf"
               download
               aria-label="Download Resume"
             >
               Resume
+              <Download aria-hidden className="mr-1.5 size-4" />
             </a>
           </Button>
 

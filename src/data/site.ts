@@ -8,7 +8,7 @@ export const siteConfig = {
   introduction:
     "Results-driven Frontend Developer with 1 year of professional experience in MERN stack development and startup-based product development. Proficient in React, Next.js, TypeScript, JavaScript, and Supabase. Experienced in delivering solo and team-based projects with a focus on performance, usability, and maintainable code. Strong collaboration, problem-solving, and communication skills.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "",
-  resumeUrl: "/resume/Vivek_Kumar_Resume2026.pdf",
+  resumeUrl: "/resume/Vivek_Kumar_FC_Resume_2026.pdf",
   profileImage: "/images/hero1.webp",
 };
 
