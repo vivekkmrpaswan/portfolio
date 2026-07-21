@@ -1,16 +1,36 @@
 "use client";
 
-import { Code2, Database, Server, Wrench } from "lucide-react";
+import {
+  Clock,
+  Code2,
+  Database,
+  Eye,
+  Lightbulb,
+  MessageCircle,
+  RefreshCw,
+  Server,
+  Users,
+  Wrench,
+} from "lucide-react";
 import { motion, useReducedMotion } from "framer-motion";
-import { skillCategories } from "@/data/skills";
+import { skillCategories, softSkills } from "@/data/skills";
 import { fadeUp, staggerContainer } from "@/lib/animations";
-import type { SkillCategory } from "@/types";
+import type { SkillCategory, SoftSkill } from "@/types";
 
 const categoryIcons: Record<SkillCategory["title"], typeof Code2> = {
   Frontend: Code2,
   Backend: Server,
   Database: Database,
   Tools: Wrench,
+};
+
+const softSkillIcons: Record<SoftSkill["title"], typeof Code2> = {
+  Communication: MessageCircle,
+  "Problem Solving": Lightbulb,
+  "Team Collaboration": Users,
+  Adaptability: RefreshCw,
+  "Time Management": Clock,
+  "Attention to Detail": Eye,
 };
 
 export function Skills() {
@@ -69,6 +89,42 @@ export function Skills() {
                     </span>
                   ))}
                 </div>
+              </motion.article>
+            );
+          })}
+        </div>
+
+        <motion.div variants={fadeUp} className="mt-20 max-w-3xl">
+          <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">
+            Soft Skills
+          </h2>
+          <p className="mt-4 leading-8 text-muted-foreground">
+            The non-technical strengths that shape how I work, communicate, and
+            grow within a team.
+          </p>
+        </motion.div>
+
+        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {softSkills.map((skill) => {
+            const Icon = softSkillIcons[skill.title];
+
+            return (
+              <motion.article
+                key={skill.title}
+                variants={fadeUp}
+                className="rounded-lg border bg-background p-6 shadow-sm"
+              >
+                <div className="flex items-center gap-3">
+                  <div className="flex h-10 w-10 items-center justify-center rounded-md bg-primary/10 text-primary">
+                    <Icon aria-hidden className="h-5 w-5" />
+                  </div>
+                  <h3 className="text-lg font-semibold tracking-tight">
+                    {skill.title}
+                  </h3>
+                </div>
+                <p className="mt-4 text-sm leading-6 text-muted-foreground">
+                  {skill.description}
+                </p>
               </motion.article>
             );
           })}

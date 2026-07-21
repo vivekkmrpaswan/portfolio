@@ -41,6 +41,17 @@ export type SkillCategory = {
   skills: string[];
 };
 
+export type SoftSkill = {
+  title:
+    | "Communication"
+    | "Problem Solving"
+    | "Team Collaboration"
+    | "Adaptability"
+    | "Time Management"
+    | "Attention to Detail";
+  description: string;
+};
+
 export type Project = {
   title: string;
   slug: string;
