@@ -100,7 +100,7 @@ export function Navbar() {
           {/* Desktop Resume Button */}
           <Button asChild size="sm">
             <a
-              href="/resume/Vivek_Kumar_FC_Resume_2026.pdf"
+              href="/resume/Vivek_Kumar_CV_2026-12-03.pdf"
               download
               aria-label="Download Resume"
             >
